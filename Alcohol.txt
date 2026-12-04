@@ -1,0 +1,446 @@
+# Title: Ci0x's Alcohol
+# Info: Blocks & Hides Domains Selling Alcohol
+# https://codeberg.org/Ci0x/BlockNSFW/src/branch/main/Ci0x-Domains.txt
+# https://codeberg.org/Ci0x/BlockNSFW/raw/branch/main/Ci0x-Domains.txt
+# ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
+# .................................................................................................................
+# [123]
+
+107liquor.com
+1800spirits.com
+1855.com
+247drinks.com.au
+365drinks.co.uk
+3brothersliquor.com
+
+# .................................................................................................................
+# [A]
+
+a1liquor.com
+abcfws.com
+alcohaul.sg
+alcoholdelivery.co.nz
+alcoholdelivery.com
+alcoholdelivery.com.sg
+alko.fi
+almliquor.com.au
+andysliquor.com
+applejack.com
+astorwines.com
+astorwines.com
+atozbev.com
+
+# .................................................................................................................
+# [B]
+
+barbank.com
+barkeeper.co.za
+barrelandbatch.com.au
+bbr.com
+bcliquorstores.com
+bcliquorstores.com
+beerbasket.in
+belvini.de
+bernabei.com
+bestbuyliquors.com
+beveragewarehousemi.com
+bevmo.com
+bevmo.com
+bigbarrel.co.nz
+binnys.com
+binnys.com
+blackbookspirits.com
+blackwellswines.com
+bmmishops.com
+bodeboca.com
+booozie.com
+boozehouse.com.au
+boozeshop.ph
+bottegaalcolica.com
+bottle-stop.com.au
+bottlebarn.com
+bottlebasket.co.uk
+bottlebroz.com
+bottlebuzz.com
+bottleking.com
+bottlerover.com
+bottlestoreblr.com
+brightcellars.com
+bswliquor.com
+bswliquor.com
+buymyliquor.com
+buywinesonline.com
+bws.com.au
+
+# .................................................................................................................
+# [C]
+
+callmewine.com
+canadianliquorstore.ca
+caskers.com
+caskers.com
+cavissima.com
+centaurusint.net
+cheers.com.np
+chipsliquor.com
+citydrinks.com
+copperandoak.com.au
+costplusliquors.com
+craftbeerclub.com
+craftcellars.ca
+craftshack.com
+craftshack.com
+craftspiritshop.com
+crownwineandspirits.com
+cub.com
+cwspirits.com
+
+# .................................................................................................................
+# [D]
+
+danmurphys.com.au
+decantalo.com
+delhidutyfree.co.in
+delmesaliquor.com
+downtownspirits.com
+dramfellows.com
+drankdozijn.be
+drinkair.hu
+drinko.se
+drinkology.de
+drinksdirect.com
+drinksupermarket.com
+drinksupermarket.com
+drinksvine.co.ke
+drinkun.com
+drinkupny.com
+dvliquor.com
+
+# .................................................................................................................
+# [E]
+
+easytiger.co.nz
+elevatedspiritshop.com
+empirewine.com
+epicwineandspirits.com
+everythingwine.ca
+
+# .................................................................................................................
+# [F]
+
+finewineandgoodspirits.com
+firstleaf.com
+flaskfinewines.com
+flatiron-wines.com
+flaviar.com
+frootbat.com
+
+# .................................................................................................................
+# [G]
+
+garyswine.com
+gearmoose.com
+glengarrywines.co.nz
+gobooze.com.au
+gooddrop.com.au
+goodygoody.com
+gopuff.com
+gotoliquorstore.com
+grandstore.co.za
+
+# .................................................................................................................
+# [H]
+
+hawesko.de
+hedonne.in
+highendliquor.com
+hitimewine.net
+
+# .................................................................................................................
+# [I]
+
+indianaliquor.com
+ishopliquor.com
+
+# .................................................................................................................
+# [J]
+
+johnnys.co.za
+
+# .................................................................................................................
+# [K]
+
+kakaakowine.com
+kappys.com
+klwines.com
+kroger.com
+kwalitywineshop.site
+
+# .................................................................................................................
+# [L]
+
+laithwaites.co.uk
+laywheeler.com
+lcbo.com
+lcbo.com
+libdib.com
+licorea.com
+lifenliquor.com
+limeliquor.ca
+liqourltd.com
+liquidembassy.com
+liquor.co.za
+liquorama.com
+liquorbardelivery.com
+liquorbarn.com
+liquorboutique.com
+liquorbydoor.com.au
+liquorcave.com
+liquorcity.co.za
+liquorclub.co.nz
+liquorconnect.com
+liquordelivery.co.in
+liquordepotusa.com
+liquorexpress.us
+liquorgeeks.com
+liquorhomedelivery.com.au
+liquorkart.com
+liquorland.co.nz
+liquorland.com.au
+liquorlegends.com.au
+liquorloot.com
+liquorlux.com
+liquormart.co.nz
+liquornearme.com
+liquorstaronline.co.nz
+liquorstars.com
+liquorstore-online.com
+liquorstorenearme.com
+liquortoship.com
+liquorworld.com.au
+livcheers.com
+longislandwinespirits.com
+lovescotch.com
+luekensliquors.com
+luxeliquirestore.com
+lyliquor.com
+
+# .................................................................................................................
+# [M]
+
+mainstreetliquor.com
+majestic.co.uk
+majestic.co.uk
+manila-wine.com
+marketviewliquor.com
+masterofmalt.com
+masterofmalt.com
+matthewsliquor.com.au
+maverickdirect.ca
+megabev.com
+meijer.com
+millesima.com
+minibardelivery.com
+minibardelivery.com
+missionliquor.com
+missiontrailswineandspirits.com
+mmihomedelivery.ae
+mothercityliquor.co.za
+mralkohol.hu
+mrliquor.com.au
+mybevstore.com
+mybottler.com.au
+mybottleshop.au
+mydrinx.shop
+myliquoronline.com.au
+
+# .................................................................................................................
+# [N]
+
+nakedwines.com
+nakedwines.com.au
+nationwideliquor.com
+nestorliquor.com
+nicks.com.au
+nywineandliquorwarehouse.com
+nzliquor.online
+
+# .................................................................................................................
+# [O]
+
+oakandbarrelnyc.com
+oaks.delivery
+oaksliquors.com
+ohlq.com
+onlinealcohol.in
+onlineliquor.com
+onlineshopping.coopwinespiritsbeer.com
+orderalcoholonline.com
+oregonliquorsearch.com
+
+# .................................................................................................................
+# [P]
+
+paneco.com.sg
+paulsliquor.com.au
+picknsave.com
+pogoswine.com
+primetimeliquor.com
+publix.com
+
+# .................................................................................................................
+# [Q]
+
+qualityliquorstore.com
+
+# .................................................................................................................
+# [R]
+
+ralphs.com.ph
+realcanadianliquorstore.ca
+remedyliquor.com
+reservebar.com
+reservebar.com
+reupliquor.com
+richmondcellar.com
+royalbatch.com
+royalspirit.ae
+
+# .................................................................................................................
+# [S]
+
+samliquor.com
+samsclub.com
+saq.com
+saucey.com
+seelbachs.com
+sendgifts.com
+senseoftaste.com.au
+shop.drinkspune.com
+shop4liquor.co.za
+shopliquoryxe.ca
+shopmrchow.com
+shopnsaveliquor.ca
+shopwinedirect.com
+simchaspirits.com
+sipdirect.com
+sippify.com.au
+sipsy.com
+sipwhiskey.com
+southernspirits.com
+specsonline.com
+specsonline.com
+spinneysauh.com
+spiritsandco.at
+spiritsroyale.com
+spiritstore.co.uk
+starliquor.com.au
+sudsandspirits.com
+superliquor.co.nz
+systembolaget.se
+
+# .................................................................................................................
+# [T]
+
+tagliquorstores.ca
+tagliquorstores.com
+takealot.com
+tallidrinks.com
+tanners-wines.co.uk
+tannico.it
+tasteselectrepeat.com
+thebar.com
+thebarrelreserve.com
+thebarreltap.com
+thebeerguy.ca
+thebeerstore.ca
+theboozeoutlet.com
+thebottleclub.com
+thebourbonconcierge.com
+thedrinksbasket.com
+thedropstore.com
+thegoodwine.co.nz
+theliquorbarn.com
+theliquorbook.com
+theliquorbros.com
+theliquorcartel.com
+theliquorshop.com.sg
+theliquorstore.com
+thewhiskyexchange.com
+thewhiskyexchange.com
+thirst.com.ph
+thirstycamel.com.au
+thirstyliquor.co.nz
+tipxy.com
+topshelfliquor.co.nz
+topshelfwineandspirits.com
+totalwine.com
+totalwine.com
+twinliquors.com
+
+# .................................................................................................................
+# [U]
+
+uncleswinecellars.com
+uncorkitchicago.com
+uptownspirits.com
+
+# .................................................................................................................
+# [V]
+
+vinatis.com
+vinello.eu
+vinepair.com
+vinmonopolet.no
+vinomofo.com
+vinowarehouse.com
+vintagewinecellarhawaii.com
+virginwines.co.uk
+vivino.com
+
+# .................................................................................................................
+# [W]
+
+waitrosecellar.com
+warehousewinesandspirits.com
+weinfreunde.de
+westcoastliquor.com
+whiskeycaviar.com
+whiskeyonline.co.nz
+whisky.my
+whiskyandmore.co.nz
+whiskyandwhiskey.com
+whiskyauctioneer.com
+whiskyliquorstore.com
+whiskyshop.com
+willowpark.net
+winc.com
+wine-searcher.com
+wine.com
+wine.com
+wineaccess.com
+wineandbeyond.ca
+winebuyers.com
+winechateau.com
+wineinsiders.com
+wineinsiders.com
+wineintime.at
+winelibrary.com
+wineonline.ca
+wineonline.ca
+winetodeliver.com
+winetoship.com
+woodencork.com
+
+# .................................................................................................................
+# [Y]
+
+yorkshirewines.com
+youbooze.com
+
+# .................................................................................................................
+# [Z]
+
+zachys.com
+zippsliquor.com
+zyn.ca
