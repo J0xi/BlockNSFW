@@ -1,0 +1,258 @@
+# Title: Ci0x's Firearms
+# Info: Hides & Blocks Domains Selling Firearms
+# https://codeberg.org/Ci0x/BlockNSFW/src/branch/main/Ci0x-Firearms.txt
+# https://codeberg.org/Ci0x/BlockNSFW/raw/branch/main/Ci0x-Firearms.txt
+# ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
+# .................................................................................................................
+# Kywds
+
+/fire[- ]?arm[sz]/
+/gun[sz]/
+/oru[zž]je/
+/pistol[sz]/
+/rifle[sz]/
+/weapon[sz]/
+
+# .................................................................................................................
+# [A]
+
+ableammo.com
+advancedarms.com
+alleghenyarms.com
+arizona-firearms.com
+armscor.com
+armslist.com
+armssistemi.ba
+armsunlimited.com
+armyshopbl.olx.ba
+arsenalco.net
+arsenalshop.me
+atlanticfirearms.com
+
+# .................................................................................................................
+# [B]
+
+barrett.net
+barutana.rs
+beretta.com
+blackrosefirearms.com
+bojna.hr
+brownells.com
+browning-kresevo.com
+browning.com
+budsgunshop.com
+
+# .................................................................................................................
+# [C]
+
+cabelas.com
+cdnnsports.com
+cimarron-firearms.com
+classicfirearms.com
+collectorsfirearms.com
+colt.com
+czfirearms.com
+
+# .................................................................................................................
+# [D]
+
+danwessonfirearms.com
+dbarms.si
+deguns.com
+detonex.hr
+diamondbackfirearms.com
+dkfirearms.com
+dunhamssports.com
+
+# .................................................................................................................
+# [E]
+
+ellwoodepps.com
+
+# .................................................................................................................
+# [F]
+
+fanzoj.hr
+faxonfirearms.com
+fiercearms.com
+firearmland.com
+firearmsdepot.com
+firearmsinternational.biz
+firearmsnews.com
+firearmsoutletcanada.com
+firearmsunknown.com
+fnamerica.com
+fsguns.com
+fusionfirearms.com
+
+# .................................................................................................................
+# [G]
+
+galleryofguns.com
+gearfire.com
+grabagun.com
+greensport.rs
+grofmbm.rs
+gunbroker.com
+gunbuyer.com
+gundigest.com
+gunlist.us
+gunmade.com
+gunprime.com
+guns.bridgeportequip.com
+guns.com
+guns.rs
+gunsamerica.com
+gunsandammo.com
+gunsinternational.com
+gunsla.com
+gunspot.com
+gunstores.com
+gunworldburbank.com
+
+# .................................................................................................................
+# [H]
+
+handgunlaw.us
+hi-pointfirearms.com
+horizonfirearms.com
+hr-oruzje.org
+hunter.hr
+
+# .................................................................................................................
+# [I]
+
+impactguns.com
+iwi.us
+
+# .................................................................................................................
+# [J]
+
+jandjarms.com
+jimsfirearms.net
+
+# .................................................................................................................
+# [K]
+
+kalibar.rs
+kygunco.com
+
+# .................................................................................................................
+# [L]
+
+liberty-firearms.com
+lipseys.com
+lovacshop.hr
+lovactrgovina.hr
+lovcirs.com
+lovosport.rs
+lovski-oglasnik.si
+
+# .................................................................................................................
+# [M]
+
+magnumserbia.rs
+magpul.com
+maleticarms.com
+marlinfirearms.com
+maxairsoft.com
+metak.ba
+midwayusa.com
+militaryshop.mk
+mmtrade.ba
+
+# .................................................................................................................
+# [N]
+
+nagelsguns.net
+nold.si
+northeasternfirearms.com
+northwestfirearms.com
+
+# .................................................................................................................
+# [O]
+
+oruzarnica.hr
+oruzje.ba
+oruzje.com
+oruzje.hr
+oruzje.net
+oruzjeonline.com
+
+# .................................................................................................................
+# [P]
+
+palmettostatearmory.com
+panimshop.com
+pirotehnika-mptropic.rs
+polovnooruzje.com
+primaryarms.com
+puskarnicazagreb.hr
+
+# .................................................................................................................
+# [R]
+
+rangeusa.com
+reedsgunsandammo.com
+riflesupply.com
+ritosatarget.hr
+rkguns.com
+rojal.si
+ruger.com
+
+# .................................................................................................................
+# [S]
+
+savagearms.com
+scheels.com
+sekstagon.hr
+shop.joesalter.com
+sigsauer.com
+slogun.si
+slovarms.si
+smith-wesson.com
+snajper.com
+spguns.com
+sportsmans.com
+sportsmansguide.com
+sportsmansoutdoorsuperstore.com
+springer-vienna.com
+stoegerindustries.com
+supertane.rs
+
+# .................................................................................................................
+# [T]
+
+target.si
+targets.com.mk
+targetsportsusa.com
+taylorsfirearms.com
+thefirearmblog.com
+thefirearmsforum.com
+topgun.rs
+
+# .................................................................................................................
+# [U]
+
+urbandart.rs
+us.glock.com
+usafirearms.com
+usedguns.com
+
+# .................................................................................................................
+# [W]
+
+wbtguns.com
+weapondepot.com
+winchesterguns.com
+
+# .................................................................................................................
+# [X]
+
+xtremegunsandammo.com
+
+# .................................................................................................................
+# [Z]
+
+zastava-arms.rs
+zenithfirearms.com
