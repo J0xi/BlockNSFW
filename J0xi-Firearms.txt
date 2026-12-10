@@ -1,4 +1,4 @@
-# Title: Ci0x's Firearms
+# Title: J0xi's Firearms
 # Info: Hides & Blocks Domains Selling Firearms
 # https://codeberg.org/Ci0x/BlockNSFW/src/branch/main/Ci0x-Firearms.txt
 # https://codeberg.org/Ci0x/BlockNSFW/raw/branch/main/Ci0x-Firearms.txt
