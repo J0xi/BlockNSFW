@@ -1,10 +1,10 @@
-# Title: Ci0x's Streaming
+# Title: J0xi's Streaming
 # Info: Blocks & Hides Select Streaming Domains
-# https://codeberg.org/Ci0x/Sieve/src/branch/main/Ci0x-Streaming.txt
-# https://codeberg.org/Ci0x/Sieve/raw/branch/main/Ci0x-Streaming.txt
+# 
+# 
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 # .................................................................................................................
-# [123]
+# 123
 
 10.com.au
 10play.com
@@ -13,7 +13,7 @@
 9now.com.au
 
 # .................................................................................................................
-# [A]
+# A
 
 abc.com
 abc.net.au
@@ -59,7 +59,7 @@ azmovies.net
 azmoviestv.it.com
 
 # .................................................................................................................
-# [B]
+# B
 
 bek.tv
 bet.plus
@@ -74,7 +74,7 @@ bravotv.com
 britbox.com
 
 # .................................................................................................................
-# [C]
+# C
 
 canalplus.com
 canlitv.com
@@ -123,7 +123,7 @@ curiositystream.com
 cwtv.com
 
 # .................................................................................................................
-# [D]
+# D
 
 d23.com
 dacast.com
@@ -163,7 +163,7 @@ dr.dk
 dstv.com
 
 # .................................................................................................................
-# [E]
+# E
 
 efilm.online
 eon.tv
@@ -171,7 +171,7 @@ espinof.com
 espnplayer.com
 
 # .................................................................................................................
-# [F]
+# F
 
 fandor.com
 fasttv.am
@@ -217,7 +217,7 @@ funimation.com
 funimation.rest
 
 # .................................................................................................................
-# [G]
+# G
 
 gledaj.online
 gledajcrtace.rs
@@ -238,7 +238,7 @@ gonet.tv
 gostream.to
 
 # .................................................................................................................
-# [H]
+# H
 
 hallmarkchannel.com
 hallmarkdrama.com
@@ -266,7 +266,7 @@ hrt.hr
 hulu.com
 
 # .................................................................................................................
-# [I]
+# I
 
 ib3.org
 iflix.com
@@ -280,7 +280,7 @@ izzi.mx
 izzigo.tv
 
 # .................................................................................................................
-# [J]
+# J
 
 jiocinema.com
 jiotv.com
@@ -291,7 +291,7 @@ justwatch.cc
 justwatch.com
 
 # .................................................................................................................
-# [K]
+# K
 
 kanopy.com
 kapang.com
@@ -304,7 +304,7 @@ kocowa.com
 kontekst.io
 
 # .................................................................................................................
-# [L]
+# L
 
 l-tv.de
 lasestrellas.tv
@@ -320,7 +320,7 @@ looxtv.tv
 lrt.lt
 
 # .................................................................................................................
-# [M]
+# M
 
 m6.fr
 manyvids.com
@@ -372,7 +372,7 @@ myvideo.net.tw
 mzaalo.com
 
 # .................................................................................................................
-# [N]
+# N
 
 natgeotv.com
 nation.foxnews.com
@@ -412,7 +412,7 @@ npo.nl
 nrk.no
 
 # .................................................................................................................
-# [O]
+# O
 
 odysee.com
 okko.tv
@@ -434,7 +434,7 @@ osnplus.com
 ottplay.com
 
 # .................................................................................................................
-# [P]
+# P
 
 pantaya.com
 paramountnetwork.es
@@ -483,12 +483,12 @@ prvobitno.com
 puhutv.com
 
 # .................................................................................................................
-# [Q]
+# Q
 
 qubit.tv
 
 # .................................................................................................................
-# [R]
+# R
 
 raiplay.it
 rakuten.tv
@@ -515,7 +515,7 @@ rtve.es
 russianfilmhub.com
 
 # .................................................................................................................
-# [S]
+# S
 
 sbs.com.au
 scener.com
@@ -578,7 +578,7 @@ svevid.net
 svtplay.se
 
 # .................................................................................................................
-# [T]
+# T
 
 talk.tv
 tataplay.com
@@ -658,7 +658,7 @@ twitchcon.com
 twitchrivals.com
 
 # .................................................................................................................
-# [U]
+# U
 
 u.co.uk
 ultrapeliculashd.com
@@ -703,7 +703,7 @@ vtvcab.vn
 vudu.com
 
 # .................................................................................................................
-# [W]
+# W
 
 wakanim.tv
 watchcharge.com
@@ -723,7 +723,7 @@ wuaki.tv
 ww2.movistar.cl
 
 # .................................................................................................................
-# [X]
+# X
 
 xfinity.com
 xfinityoncampus.com
@@ -731,7 +731,7 @@ xumo.com
 xumo.tv
 
 # .................................................................................................................
-# [Y]
+# Y
 
 yallo.ch
 yallo.tv
@@ -742,7 +742,7 @@ yousee.dk
 yupptv.com
 
 # .................................................................................................................
-# [Z]
+# Z
 
 zappn.tv
 zattoo.com
@@ -768,192 +768,3 @@ primewire
 putlocker
 yify
 yts
-
-
-1movies.tv
-afdah.info
-azm.to
-bflix.to
-c1ne.co
-cineb.net
-cinehub.to
-cineplex.to
-classic-tv.com
-dosmovies.com
-emovies.io
-euroPixHD.io
-eztv.re
-f2movies.to
-ffmovies.ru
-filmxy.tv
-flixgo.sx
-flixhq.ru
-flixhq.to
-flixtor.to
-fmovies.to
-fmovies.wtf
-fmoviesz.to
-freemoviesfull.cc
-gomovies-online.cam
-gomovies.sx
-goojara.to
-gostream.site
-hdtoday.tv
-hurawatch.at
-hurawatch.cc
-lookmovie.foundation
-lookmovie.io
-losmovies.sx
-m4ufree.tv
-m4uhd.tv
-movie-web.app
-movierulz.vc
-movies.disney
-movies2watch.cc
-moviesjoy.to
-moviestowatch.tv
-myflixer.to
-myflixerz.to
-onlinemovieshindi.com
-seehd.nl
-series9.la
-sflix.to
-soap2day.sh
-soap2day.to
-soapgate.org
-solarmovie.pe
-solarmoviez.ru
-streamdreams.org
-thepiratebay.org
-tinyzonetv.to
-tubitv-unblocked.com
-vumoo.to
-w-123movies.com
-watchfree.at
-watchseries.is
-watchserieshd.tv
-watchtvseries.io
-yesmovies.ag
-yesmovies.vc
-ymovies.se
-ymovies.vip
-yomovies.bid
-yrsprts.stream
-ytshd.top
-ytsmx.com
-ytstv.me
-zmovies.cc
-
-# Video Hosting Sites
-
-anonfiles.com
-bayfiles.com
-bibix.cc
-bitbucket.io
-bunnycdn.ru
-clicknupload.cc
-dood.cx
-dood.re
-dood.so
-dood.to
-dood.watch
-dood.wf
-dood.work
-doodstream.com
-drop.download
-dropapk.to
-dropload.io
-ds2play.com
-embedwish.com
-fastream.cc
-file.io
-filelions.live
-filelions.to
-filemoon.sx
-filepress.click
-filepress.store
-filepress.xyz
-files.im
-filevip.cc
-filsrol.com
-goodstream.uno
-gounlimited.to
-hxfile.co
-hydrax.net
-krakenfiles.com
-letsupload.io
-luluvdoo.com
-mcloud.to
-megadl.link
-megashare9.to
-megaupload.nz
-mixdrop.co
-mixdrop.sn
-movie2k.ch
-mp4upload.com
-mystore.to
-nitro.download
-ok.ru
-pixeldrain.com
-prostream.to
-rapidgator.net
-
-## S
-savefiles.com
-sbembed.com
-send.cm
-solidfiles.com
-stream.io
-streamhide.com
-streamlare.com
-streamplay.to
-streamsb.net
-streamta.site
-streamtape.com
-streamtape.to
-streamwish.com
-streamwish.to
-supervideo.cc
-supervideo.tv
-
-## T
-taylorplayer.com
-thevideo.me
-tubeload.co
-tusfiles.com
-upload.ee
-uploadhaven.com
-uploadhub.to
-uploadrar.com
-uptobox.com
-userload.co
-
-## V
-veev.to
-verystream.com
-vidbom.com
-vidcloud9.com
-videa.hu
-vidembed.cc
-videobin.org
-videomega.tv
-videovard.sx
-vidhidehub.com
-vidlox.me
-vidmoly.me
-vidmoly.to
-vidnext.net
-vidoza.net
-vidplay.to
-vidsrc.me
-vidsrc.xyz
-vimeo.com
-vinovo.to
-voe.sx
-voeunbl0cked.com
-vshare.is
-vudeo.net
-vup.to
-waaw.to
-wavehd.com
-wolfstream.tv
