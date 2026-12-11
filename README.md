@@ -1,3 +1,0 @@
-# BlockNSFW
-
-BlockNSFW Lists
