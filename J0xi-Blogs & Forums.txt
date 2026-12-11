@@ -53,6 +53,7 @@ ignboards.com
 # M
 
 # d
+medium.com
 minecraftforum.net
 
 # sd
