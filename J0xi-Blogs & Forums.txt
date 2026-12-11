@@ -79,6 +79,7 @@ help.roblox.com
 
 # d
 steamcommunity.com
+substack.com
 
 # sd
 community.secondlife.com
