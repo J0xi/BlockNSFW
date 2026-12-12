@@ -165,7 +165,6 @@ $alltheinternet.com
 # .................................................................................................................
 # A
 
-# dacxiomsearch.com
 andisearch.com
 ask.co.uk
 ask.com
@@ -173,6 +172,7 @@ auone.jp
 askjeeves
 
 # sd
+recherche.aol.fr
 search.aol.ca
 search.aol.co.uk
 search.aol.com
@@ -205,6 +205,7 @@ coccoc.com/search
 
 daosearch.com
 daum.net
+dacxiomsearch.com
 disconnect.me/search
 dogpile.com
 
@@ -238,7 +239,6 @@ gmx.net/web/search
 gogglesearch.net
 goo.ne.jp
 goodsearch.com
-google.*
 google.ac
 google.ad
 google.ae
@@ -527,7 +527,6 @@ qwant.net
 # R
 
 rambler.ru
-recherche.aol.fr
 runnaroo.com
 
 # .................................................................................................................
@@ -535,7 +534,6 @@ runnaroo.com
 
 search-results.com
 search.com
-search.yahoo.com
 searchalot.com
 searchencrypt.com
 searchengine.party
@@ -547,10 +545,9 @@ sm.cn
 so.com
 sogou.com
 st8.at
-
 startpage.com
 startpage.eu
-...
+
 searx
 searxng
 /^https?:\/\/[^\/?#]*searx[^\/?#]*(?:[\/?#]|$)/i
@@ -573,14 +570,14 @@ thefloatinglab.world
 uol.com.br/busca
 
 # .................................................................................................................
-# [V]
+# V
 
 veromi.com
 viendex.com
 virgilio.it
 
 # .................................................................................................................
-# [W]
+# W
 
 webcrawler.com
 wiby.me
@@ -589,22 +586,21 @@ wow.com
 wp.pl
 
 # .................................................................................................................
-# [X]
+# X
 
 xayn.com
 
 # .................................................................................................................
-# [Y]
+# Y
 
 ya.ru
+yandex
 yep.com
 yioop.com
 you.com
-...
-yandex
 
 # .................................................................................................................
-# [Z]
+# Z
 
 zapmeta.com
 
