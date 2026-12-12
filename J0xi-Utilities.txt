@@ -1,7 +1,7 @@
 # Title: J0xi's Utilities
 # Info: Blocks & Hides AI domains, Browsers, Download Sites & Search Engines 
-# https://github.com/J0xi/BlockNSFW/blob/main/J0xi-Utilities.txt
-# https://raw.githubusercontent.com/J0xi/BlockNSFW/refs/heads/main/J0xi-Utilities.txt
+# https://github.com/J0xi/bNSFW/blob/main/J0xi-Utilities.txt
+# https://raw.githubusercontent.com/J0xi/bNSFW/refs/heads/main/J0xi-Utilities.txt
 # Source(s): https://github.com/searxng/searx-instances
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 
@@ -149,14 +149,14 @@ SEARCH
 $alltheinternet.com
 
 # .................................................................................................................
-# [123]
+# 123
 
 100searchengines.com
 123people.de
 9ifly.cn
 
 # .................................................................................................................
-# [A]
+# A
 
 acxiomsearch.com
 andisearch.com
@@ -546,7 +546,7 @@ searxng
 /^https?:\/\/[^\/?#]*searx[^\/?#]*(?:[\/?#]|$)/i
 
 # .................................................................................................................
-# [T]
+# T
 
 teoma.com
 terra.com
@@ -555,7 +555,7 @@ tiscali.it
 trovit.com
 
 # .................................................................................................................
-# [U]
+# U
 
 uol.com.br/busca
 
