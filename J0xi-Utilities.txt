@@ -33,8 +33,6 @@ avg.com/en-ww/secure-browser
 
 beakerbrowser.com
 boltbrowser.app
-browser.qq.com
-browser.yandex.com
 
 # .................................................................................................................
 # C
@@ -42,30 +40,49 @@ browser.yandex.com
 chameleonbrowser.com
 chromium.org
 citrio.com
-comet.perplexity.ai
+
+# .................................................................................................................
+# D
+
 diabrowser.com
 dolphin-browser-app.com
 dolphin.com
 dolphinbrowserfree.com
 duckduckgo.com/app
+
+# .................................................................................................................
+# E
+
 epicbrowser.com
+
+# .................................................................................................................
+# F
+
 falkon.org
 flashpeak.com
 floorp.app
 fluidbrowser.com
-getdot.js.org
+
+# .................................................................................................................
+# G
+
 ghostery.com/private-browser
 google.com/chrome/beta
 google.com/chrome/canary
 google.com/chrome/dev 
 google.com/chrome
-icab.de
-ilvruan.com
 
 # .................................................................................................................
 # I
 
 iridiumbrowser.de
+icab.de
+ilvruan.com
+
+# .................................................................................................................
+# J
+
+getdot.js.org
 
 # .................................................................................................................
 # K
@@ -97,9 +114,13 @@ opera.com
 # .................................................................................................................
 # P
 
+# d
 palemoon.org
 polaritybrowser.netlify.app
 puffin.com
+
+# sd
+comet.perplexity.ai
 
 # .................................................................................................................
 # R
@@ -168,8 +189,10 @@ $alltheinternet.com
 andisearch.com
 ask.co.uk
 ask.com
+askjeeves.com
+askjeeves2.com
+askjeeves.net
 auone.jp
-askjeeves
 
 # sd
 recherche.aol.fr
@@ -187,12 +210,8 @@ biglobe.ne.jp
 bing.com
 blekko.com
 blinde-kuh.de
-bndkt
 boardreader.com
 bunse.xyz
-busca.uol.com.br
-
-bndkt
 
 # .................................................................................................................
 # C
@@ -567,7 +586,11 @@ thefloatinglab.world
 # .................................................................................................................
 # U
 
+# d
 uol.com.br/busca
+
+# sd
+busca.uol.com.br
 
 # .................................................................................................................
 # V
@@ -594,7 +617,11 @@ xayn.com
 # Y
 
 ya.ru
-yandex
+yandex.by
+yandex.com
+yandex.com.tr
+yandex.ru
+yandex.tm
 yep.com
 yioop.com
 you.com
