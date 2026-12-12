@@ -623,6 +623,7 @@ yandex.com.tr
 yandex.kz
 yandex.ru
 yandex.tm
+yandex.uz
 yep.com
 yioop.com
 you.com
